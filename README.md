@@ -6,7 +6,7 @@
 
 Noctalia Greeter is a minimal, customizable Wayland login greeter available directly in Radova Linux. Built for greetd and tightly integrated with Noctalia Shell, it provides user authentication, session selection, power controls, and consistent wallpaper-driven theming for Wayland compositors like Niri, Hyprland, Sway, and Labwc.
 
-[!See Documentation]( https://packer.radova/package-name )
+[!See Documentation]( https://packer.radova/noctalia-greeter )
 
 # Metadata
 
@@ -15,7 +15,7 @@ Noctalia Greeter is a minimal, customizable Wayland login greeter available dire
 | Architecture   | [x86_64](https://archlinux.org/packages/?arch=x86_64 "Browse packages for x86_64 architecture") |
 | Repository     | base                                                                                            |
 | Upstream       | https://github.com/noctalia-dev/noctalia-greeter                                                |
-| License(s)     | MIT                                                                                             |
+| License(s)     |                                                                                                 |
 | Maintainers    | Al Muhdil Karim, Kautsar                                                                        |
 | Package Size   | 1.8 MB                                                                                          |
 | Installed Sise | 4.7 MB                                                                                          |

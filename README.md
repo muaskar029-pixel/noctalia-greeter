@@ -1,41 +1,53 @@
-# Package name
+# Noctalia-greeter
 
-**Package Lead**
+**Minimal greetd greeter matching the look and feel of Noctalia Shell**
 
 ![Project Screenshot](assets/image/readme.webp)
 
-Package description
+Noctalia Greeter is a minimal, customizable Wayland login greeter available directly in Radova Linux. Built for greetd and tightly integrated with Noctalia Shell, it provides user authentication, session selection, power controls, and consistent wallpaper-driven theming for Wayland compositors like Niri, Hyprland, Sway, and Labwc.
 
 [!See Documentation]( https://packer.radova/package-name )
 
 # Metadata
 
-| Meta              | Description   |
-|-------------------|---------------|
-| Architecture      |               |   
-| Repository        |               |
-| Upstream          |               |   
-| License(s)        |               |   
-| Maintainers       |               |   
-| Package Size      |               |   
-| Installed Sise    |               |   
-| Last Buid         |               |   
-| Signature Date    |               |   
-| Last Updated      |               |   
+| Meta           | Description                                                                                     |
+| -------------- | ----------------------------------------------------------------------------------------------- |
+| Architecture   | [x86_64](https://archlinux.org/packages/?arch=x86_64 "Browse packages for x86_64 architecture") |
+| Repository     | base                                                                                            |
+| Upstream       | https://github.com/noctalia-dev/noctalia-greeter                                                |
+| License(s)     | MIT                                                                                             |
+| Maintainers    | Al Muhdil Karim, Kautsar                                                                        |
+| Package Size   | 1.8 MB                                                                                          |
+| Installed Sise | 4.7 MB                                                                                          |
+| Last Buid      |                                                                                                 |
+| Signature Date |                                                                                                 |
+| Last Updated   |                                                                                                 |
  
 
-| Dependencies      | Make Dependencies   | Optional Dependencies | Check Dependencies  | Required By  | 
-|-------------------|---------------------|-----------------------| --------------------| -------------|
-| Architecture      |                     |                       |                     |              |
-| Repository        |                     |                       |                     |              |
-| Upstream          |                     |                       |                     |              |
-| License(s)        |                     |                       |                     |              |
-| Maintainers       |                     |                       |                     |              |
-| Package Size      |                     |                       |                     |              |
-| Installed Size    |                     |                       |                     |              |
-| Last Build        |                     |                       |                     |              |
-| Signature Date    |                     |                       |                     |              |
-| Last Updated      |                     |                       |                     |              |
+| Dependencies | Make Dependencies | Optional Dependencies | Check Dependencies | Required By |
+| ------------ | ----------------- | --------------------- | ------------------ | ----------- |
+| bash         | git               | noctalia              |                    | greetd      |
+| cairo        | meson             | polkit                |                    |             |
+| dbus         | nlohmann-json     | xorg-xinit            |                    |             |
+| fontconfig   | stb               |                       |                    |             |
+| freetype2    | wayland-protocols |                       |                    |             |
+| gcc-libs     |                   |                       |                    |             |
+| glib2        |                   |                       |                    |             |
+| glibc        |                   |                       |                    |             |
+| greetd       |                   |                       |                    |             |
+| libgcc       |                   |                       |                    |             |
+| libglvnd     |                   |                       |                    |             |
+| libinput     |                   |                       |                    |             |
+| libjxl       |                   |                       |                    |             |
+| librsvg      |                   |                       |                    |             |
+| libstdc++    |                   |                       |                    |             |
+| libwebp      |                   |                       |                    |             |
+| libxkbcommon |                   |                       |                    |             |
+| libxml2      |                   |                       |                    |             |
+| pango        |                   |                       |                    |             |
+| tomlplusplus |                   |                       |                    |             |
+| wayland      |                   |                       |                    |             |
+| wlroots0.20  |                   |                       |                    |             |
 
 # Actions
 [Report](https://github.com/radova-packs/tracker/issues)
